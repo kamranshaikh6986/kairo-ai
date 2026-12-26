@@ -1,0 +1,6 @@
+{
+  "name": "Kairo AI",
+  "description": "An intelligent conversational AI assistant with persistent chat history, streaming responses, code formatting, and multimodal image support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
