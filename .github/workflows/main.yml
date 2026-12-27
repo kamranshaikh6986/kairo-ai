@@ -53,6 +53,7 @@ jobs:
       - name: Generate Android Icons
         run: |
           npm install --save-dev @capacitor/assets
+          --legacy-peer-deps
           npx @capacitor/assets generate --android
       
       - name: Sync
